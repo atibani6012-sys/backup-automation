@@ -1,0 +1,74 @@
+# backup-automation
+
+> Automated PostgreSQL/MySQL backup scripts with rotation, compression, and S3 upload
+
+## Installation
+
+```bash
+pip install backup-automation
+# or
+git clone https://github.com/atibani6012-sys/backup-automation.git
+cd backup-automation
+pip install -r requirements.txt
+```
+
+## Usage
+
+```bash
+python main.py --help
+python main.py /path/to/project
+python main.py /path/to/project --output report.json
+```
+
+## Features
+
+- ✅ Automated PostgreSQL/MySQL backup scripts with rotation, compression, and S3 upload
+- ✅ Built with Claude Code using GPT-4o
+- ✅ JSON and text report output
+- ✅ Configurable analysis depth
+- ✅ CI/CD integration ready
+- ✅ Cross-platform support
+
+## How It Works
+
+This tool uses AI-powered analysis to analyze schemas, optimize queries, and manage migrations.
+
+### Architecture
+
+```
+backup-automation/
+├── main.py          # Main entry point
+├── analyzer.py         # Core analysis engine
+├── reporter.py         # Report generation
+├── utils.py            # Utility functions
+├── requirements.txt    # Dependencies
+└── README.md           # This file
+```
+
+## Requirements
+
+- Python 3.8+
+- See `requirements.txt` for dependencies
+
+## License
+
+MIT License
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
+
+## Screenshots
+
+### Code Analysis
+![Code Analysis](screenshots/code.png)
+
+### CLI Output
+![CLI Output](screenshots/output.png)
+
+### Report
+![Report](screenshots/report.png)
